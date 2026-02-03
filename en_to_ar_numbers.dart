@@ -1,4 +1,3 @@
-// ignore_for_file: unnecessary_this, avoid_print
 
 class Data {
   const Data._();
@@ -61,7 +60,7 @@ void main() {
 
   final String target = convertor.convertedArNumber;
 
-  print("Target Arabic Number => $target");
+  print("Arabic Number => $target");
 
   // OutPut => Target Arabic Number => ١٣٠٩٣٤٠٠٤٥
 }
